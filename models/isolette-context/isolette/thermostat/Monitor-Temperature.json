@@ -20,17 +20,29 @@
     {
       "id": "2dbbdcf0-9a44-8e9c-a1ee-d45d56891367",
       "kind": "port",
-      "name": "Lower and upper alarm temperature",
+      "name": "",
       "portKind": "flow"
     },
     {
       "id": "92548482-c1c6-8a6b-9996-46d17cc94923",
       "kind": "port",
-      "name": "Monitor status, alarm control",
+      "name": "",
       "portKind": "flow"
     },
     {
       "id": "c797c36d-d97e-8b80-86ed-50a7062db090",
+      "kind": "port",
+      "name": "Lower and upper alarm temperature",
+      "portKind": "flow"
+    },
+    {
+      "id": "5dba7016-c7f0-8e07-8144-2e6dbbe46d0f",
+      "kind": "port",
+      "name": "Monitor status, alarm control",
+      "portKind": "flow"
+    },
+    {
+      "id": "64512844-68db-8481-9515-9c6fe475edc1",
       "kind": "port",
       "name": "Current temperature",
       "portKind": "flow"
@@ -46,14 +58,9 @@
       }
     },
     {
-      "id": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
+      "id": "16be4f36-7a7d-8657-a210-cea75b722340",
       "kind": "function",
-      "name": "Manage Alarm",
-      "definitionId": "e03546fa-7a94-8923-aa80-68dbc8c8534a",
-      "props": {
-        "allocatedTo": "page:54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267#700f1a44-cd7e-847d-8368-aba99a22c7e3",
-        "satisfies": "req:f885d5e4-217d-83d6-877a-581e8f275756,req:eb49b6fb-a6c6-8cef-823f-423bc22b12bc"
-      }
+      "name": "Detect Monitor Failure"
     },
     {
       "id": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
@@ -66,9 +73,26 @@
       }
     },
     {
-      "id": "16be4f36-7a7d-8657-a210-cea75b722340",
+      "id": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
       "kind": "function",
-      "name": "Detect Monitor Failure"
+      "name": "Manage Alarm",
+      "definitionId": "e03546fa-7a94-8923-aa80-68dbc8c8534a",
+      "props": {
+        "allocatedTo": "page:54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267#700f1a44-cd7e-847d-8368-aba99a22c7e3",
+        "satisfies": "req:f885d5e4-217d-83d6-877a-581e8f275756,req:eb49b6fb-a6c6-8cef-823f-423bc22b12bc"
+      }
+    },
+    {
+      "id": "a51ea44c-5e97-8fa2-b40d-1beb8a7433c7",
+      "kind": "logic",
+      "name": "Fork",
+      "logicOp": "AND"
+    },
+    {
+      "id": "4dd7eadb-ea3b-857c-a9e7-53f204e99ece",
+      "kind": "logic",
+      "name": "Join",
+      "logicOp": "AND"
     },
     {
       "id": "afbd0c55-0279-8e0f-9016-13ad5d86bd77",
@@ -77,82 +101,115 @@
       "content": "The handbook does not say how the thermostat detects a monitor failure (A.5.2.4). Detect Monitor Failure and the monitor internal failure it reports are modelled; how it detects one is not."
     },
     {
-      "id": "e298759e-fc93-8ee0-b346-c42aa8447301",
+      "id": "48bb8041-f700-8e53-9fc0-6b4b4aa2c00b",
       "kind": "flowArrow",
-      "name": "Lower and upper alarm temperature",
+      "name": "",
       "from": "2dbbdcf0-9a44-8e9c-a1ee-d45d56891367",
+      "to": "e450f5d5-8e6b-8351-a16d-0239d6e0f047"
+    },
+    {
+      "id": "9b83a214-b61f-81b1-928c-9438aee2a037",
+      "kind": "flowArrow",
+      "name": "",
+      "from": "e450f5d5-8e6b-8351-a16d-0239d6e0f047",
+      "to": "a51ea44c-5e97-8fa2-b40d-1beb8a7433c7"
+    },
+    {
+      "id": "47ed71b2-5af1-8dbd-94c9-a524fef280fb",
+      "kind": "flowArrow",
+      "name": "",
+      "from": "a51ea44c-5e97-8fa2-b40d-1beb8a7433c7",
       "to": "50747fd7-0d4c-8621-b5f9-015374f9ab13"
     },
     {
-      "id": "3ed06fe3-6cfc-8fd7-bc33-3974e6ab18e5",
+      "id": "791cd152-1949-8f2e-8718-e8767ef9c71a",
       "kind": "flowArrow",
-      "name": "Current temperature validity",
-      "from": "c797c36d-d97e-8b80-86ed-50a7062db090",
+      "name": "",
+      "from": "a51ea44c-5e97-8fa2-b40d-1beb8a7433c7",
+      "to": "16be4f36-7a7d-8657-a210-cea75b722340"
+    },
+    {
+      "id": "8a4ee419-6361-8f4d-a77c-ce0162d3ac99",
+      "kind": "flowArrow",
+      "name": "",
+      "from": "50747fd7-0d4c-8621-b5f9-015374f9ab13",
+      "to": "4dd7eadb-ea3b-857c-a9e7-53f204e99ece"
+    },
+    {
+      "id": "a931a91a-38cf-8f02-91aa-c6ea88250984",
+      "kind": "flowArrow",
+      "name": "",
+      "from": "16be4f36-7a7d-8657-a210-cea75b722340",
+      "to": "4dd7eadb-ea3b-857c-a9e7-53f204e99ece"
+    },
+    {
+      "id": "b05e77b6-856c-8734-a64d-795f6fb0493b",
+      "kind": "flowArrow",
+      "name": "",
+      "from": "4dd7eadb-ea3b-857c-a9e7-53f204e99ece",
       "to": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
       "toPort": "3dc11c25-cb45-834e-80e8-b6775a9bff46"
     },
     {
-      "id": "2071898c-abf4-8555-8ec0-6ea61dd5755e",
+      "id": "87f02281-4559-8fd4-a2e8-b99c7b715c32",
       "kind": "flowArrow",
-      "name": "Current temperature",
-      "from": "c797c36d-d97e-8b80-86ed-50a7062db090",
+      "name": "",
+      "from": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
       "to": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
+      "fromPort": "96bd3799-267f-8e9f-aad0-f103db78b841",
       "toPort": "6fb11e92-db57-8aa5-8475-433e16641fb5"
     },
     {
-      "id": "173210a5-4c91-8a4b-ba4a-fd90ee42ed3a",
+      "id": "43a4e252-916d-8980-8934-d6c441abe39a",
       "kind": "flowArrow",
-      "name": "Alarm range",
-      "from": "50747fd7-0d4c-8621-b5f9-015374f9ab13",
-      "to": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
-      "toPort": "1de65fda-9c21-89c6-b3d1-55d75b15d917"
+      "name": "",
+      "from": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
+      "to": "f5a32aee-92b5-8656-94f9-c6c4ad08a150",
+      "fromPort": "1de65fda-9c21-89c6-b3d1-55d75b15d917"
     },
     {
-      "id": "cfd3831a-582b-8af1-93d3-743d5a31a4bb",
+      "id": "4f55ab11-cf7c-8871-9db1-e9e45706123a",
       "kind": "flowArrow",
-      "name": "Monitor interface failure",
-      "from": "50747fd7-0d4c-8621-b5f9-015374f9ab13",
-      "to": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
-      "toPort": "96bd3799-267f-8e9f-aad0-f103db78b841"
+      "name": "",
+      "from": "f5a32aee-92b5-8656-94f9-c6c4ad08a150",
+      "to": "92548482-c1c6-8a6b-9996-46d17cc94923"
     },
     {
-      "id": "e6829a87-b30d-83a5-a938-2f6e38803727",
+      "id": "e298759e-fc93-8ee0-b346-c42aa8447301",
       "kind": "flowArrow",
-      "name": "Monitor internal failure",
-      "from": "16be4f36-7a7d-8657-a210-cea75b722340",
-      "to": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
-      "toPort": "a0e15fb0-38c9-8c93-aec1-a2d4da620e28"
-    },
-    {
-      "id": "4ab8117a-c662-81b8-a705-e692c7e2b4b5",
-      "kind": "flowArrow",
-      "name": "Monitor mode",
-      "from": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
-      "to": "50747fd7-0d4c-8621-b5f9-015374f9ab13",
-      "fromPort": "b26082fd-ef88-8b52-a5d0-2df9a129c14a"
-    },
-    {
-      "id": "19baa24b-4603-816f-b28c-ea1923efe6e8",
-      "kind": "flowArrow",
-      "name": "Monitor mode",
-      "from": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
-      "to": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
-      "fromPort": "ea2bfb9f-2d42-8273-8f2b-dfd81e251b1c",
-      "toPort": "3d1ebf49-390c-8651-b063-c91a9e35a639"
+      "name": "Lower and upper alarm temperature",
+      "from": "c797c36d-d97e-8b80-86ed-50a7062db090",
+      "to": "50747fd7-0d4c-8621-b5f9-015374f9ab13"
     },
     {
       "id": "e7397a93-ac97-8fb3-996a-71ec992db5d1",
       "kind": "flowArrow",
       "name": "Monitor status",
       "from": "50747fd7-0d4c-8621-b5f9-015374f9ab13",
-      "to": "92548482-c1c6-8a6b-9996-46d17cc94923"
+      "to": "5dba7016-c7f0-8e07-8144-2e6dbbe46d0f"
+    },
+    {
+      "id": "3ed06fe3-6cfc-8fd7-bc33-3974e6ab18e5",
+      "kind": "flowArrow",
+      "name": "Current temperature validity",
+      "from": "64512844-68db-8481-9515-9c6fe475edc1",
+      "to": "f6a21b41-c2fe-8edd-973d-ebb3e17d7ad8",
+      "toPort": "a0e15fb0-38c9-8c93-aec1-a2d4da620e28"
+    },
+    {
+      "id": "2071898c-abf4-8555-8ec0-6ea61dd5755e",
+      "kind": "flowArrow",
+      "name": "Current temperature",
+      "from": "64512844-68db-8481-9515-9c6fe475edc1",
+      "to": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
+      "toPort": "3d1ebf49-390c-8651-b063-c91a9e35a639"
     },
     {
       "id": "30c48f92-d031-82a8-b22d-141183299338",
       "kind": "flowArrow",
       "name": "Alarm control",
       "from": "5131d11c-740d-8f2e-8a90-5c5f3e96c3f6",
-      "to": "92548482-c1c6-8a6b-9996-46d17cc94923",
+      "to": "5dba7016-c7f0-8e07-8144-2e6dbbe46d0f",
       "fromPort": "9177f817-2aa9-8ca3-9685-007fd3eb1046"
     }
   ]

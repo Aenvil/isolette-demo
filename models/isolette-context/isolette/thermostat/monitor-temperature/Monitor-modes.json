@@ -16,31 +16,19 @@
     {
       "id": "3dc11c25-cb45-834e-80e8-b6775a9bff46",
       "kind": "port",
-      "name": "Current temperature validity",
+      "name": "",
       "portKind": "flow"
     },
     {
       "id": "96bd3799-267f-8e9f-aad0-f103db78b841",
       "kind": "port",
-      "name": "Monitor interface failure",
+      "name": "",
       "portKind": "flow"
     },
     {
       "id": "a0e15fb0-38c9-8c93-aec1-a2d4da620e28",
       "kind": "port",
-      "name": "Monitor internal failure",
-      "portKind": "flow"
-    },
-    {
-      "id": "b26082fd-ef88-8b52-a5d0-2df9a129c14a",
-      "kind": "port",
-      "name": "Monitor mode to the monitor interface",
-      "portKind": "flow"
-    },
-    {
-      "id": "ea2bfb9f-2d42-8273-8f2b-dfd81e251b1c",
-      "kind": "port",
-      "name": "Monitor mode to the alarm",
+      "name": "Current temperature validity",
       "portKind": "flow"
     },
     {

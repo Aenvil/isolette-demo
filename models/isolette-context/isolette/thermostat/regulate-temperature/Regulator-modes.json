@@ -16,31 +16,19 @@
     {
       "id": "67ad4adf-7ed3-8fbf-b9ad-7df8e6e9e71a",
       "kind": "port",
-      "name": "Current temperature validity",
+      "name": "",
       "portKind": "flow"
     },
     {
       "id": "6721eaa2-e42c-8676-be7f-d263063f0444",
       "kind": "port",
-      "name": "Regulator interface failure",
+      "name": "",
       "portKind": "flow"
     },
     {
       "id": "9fca4c0b-3445-826e-8b9e-92f38bf6681f",
       "kind": "port",
-      "name": "Regulator internal failure",
-      "portKind": "flow"
-    },
-    {
-      "id": "d37ad6ae-e22a-8b2f-a722-247590f0d256",
-      "kind": "port",
-      "name": "Regulator mode to the regulator interface",
-      "portKind": "flow"
-    },
-    {
-      "id": "ec12f95a-a273-81e3-8874-6156c4c8f040",
-      "kind": "port",
-      "name": "Regulator mode to the heat source",
+      "name": "Current temperature validity",
       "portKind": "flow"
     },
     {

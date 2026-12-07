@@ -10,8 +10,8 @@
   "statement": "The infant in the isolette cannot hold its own temperature, so it depends on the current temperature of the air in the isolette being safe.",
   "status": "draft",
   "implementationStatus": "not_started",
-  "createdAt": "2026-11-04T08:01:03.000Z",
-  "modifiedAt": "2026-11-04T08:01:03.000Z",
+  "createdAt": "2026-11-04T08:01:07.000Z",
+  "modifiedAt": "2026-11-04T08:01:07.000Z",
   "customAttributeValues": {
     "73e9a8ff-4d4a-83a6-be5b-275109cea193": "A.2.1"
   }

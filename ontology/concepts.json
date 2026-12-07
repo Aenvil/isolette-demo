@@ -19,7 +19,18 @@
     "hidden": [],
     "definition": "A knob, key or switch on the operator interface with which the nurse sets the isolette.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:55.000Z"
+    "addedAt": "2026-11-04T08:00:59.000Z"
+  },
+  {
+    "id": "0ea5651c-eb6a-803c-b026-a7c7b877236f",
+    "kind": "term",
+    "preferred": "cycle",
+    "admitted": [],
+    "deprecated": [],
+    "hidden": [],
+    "definition": "One pass of the thermostat through its functions; the thermostat repeats it for as long as it is on.",
+    "scope": "project",
+    "addedAt": "2026-11-04T08:00:54.000Z"
   },
   {
     "id": "17deda01-047f-8256-93d2-d0763942695d",
@@ -102,6 +113,17 @@
     "definition": "An enclosed infant bed that keeps an infant in warmed air.",
     "scope": "project",
     "addedAt": "2026-11-04T08:00:01.000Z"
+  },
+  {
+    "id": "35379bc6-2e7d-8e36-bdfe-f33ab145c05d",
+    "kind": "term",
+    "preferred": "repeat",
+    "admitted": [],
+    "deprecated": [],
+    "hidden": [],
+    "definition": "The point on a functional flow at which a cycle goes back to its start.",
+    "scope": "project",
+    "addedAt": "2026-11-04T08:00:55.000Z"
   },
   {
     "id": "364eaa6c-b4e1-8bda-9d07-31eea47a4580",
@@ -239,6 +261,17 @@
     "addedAt": "2026-11-04T08:00:53.000Z"
   },
   {
+    "id": "6a8cf615-a164-8fe6-8768-0dd47dd88f35",
+    "kind": "term",
+    "preferred": "fork",
+    "admitted": [],
+    "deprecated": [],
+    "hidden": [],
+    "definition": "The point on a functional flow at which the flow splits into branches that run in parallel.",
+    "scope": "project",
+    "addedAt": "2026-11-04T08:00:56.000Z"
+  },
+  {
     "id": "6ab45ef7-f1ee-8bdc-9039-c091c259540b",
     "kind": "term",
     "preferred": "regulator",
@@ -318,6 +351,17 @@
     "definition": "A value that says whether a reading or a setting can be used: valid or invalid.",
     "scope": "project",
     "addedAt": "2026-11-04T08:00:33.000Z"
+  },
+  {
+    "id": "8534db03-b422-88ea-afc0-1b5cb520a59d",
+    "kind": "term",
+    "preferred": "join",
+    "admitted": [],
+    "deprecated": [],
+    "hidden": [],
+    "definition": "The point on a functional flow at which parallel branches meet again; the flow goes on once every branch is done.",
+    "scope": "project",
+    "addedAt": "2026-11-04T08:00:57.000Z"
   },
   {
     "id": "87019234-13ef-85aa-b5e6-ce0244c42727",
@@ -498,7 +542,7 @@
     "hidden": [],
     "definition": "What the thermostat reports back to the operator interface: the display temperature, the regulator and monitor status and the alarm control.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:56.000Z"
+    "addedAt": "2026-11-04T08:01:00.000Z"
   },
   {
     "id": "d56ea9a3-7641-8efe-b544-0201fa212930",
@@ -564,7 +608,7 @@
     "hidden": [],
     "definition": "Whoever works the operator interface; in this project, the nurse.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:54.000Z"
+    "addedAt": "2026-11-04T08:00:58.000Z"
   },
   {
     "id": "e6c75ec3-4b12-8d57-a2eb-29f0774aa27b",
@@ -645,6 +689,6 @@
     "hidden": [],
     "definition": "The act of the nurse giving a temperature setting its value at the operator interface.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:57.000Z"
+    "addedAt": "2026-11-04T08:01:01.000Z"
   }
 ]
