@@ -16,31 +16,31 @@
     {
       "id": "3dc11c25-cb45-834e-80e8-b6775a9bff46",
       "kind": "port",
-      "name": "",
+      "name": "Current temperature validity",
       "portKind": "flow"
     },
     {
       "id": "96bd3799-267f-8e9f-aad0-f103db78b841",
       "kind": "port",
-      "name": "",
+      "name": "Monitor interface failure",
       "portKind": "flow"
     },
     {
       "id": "a0e15fb0-38c9-8c93-aec1-a2d4da620e28",
       "kind": "port",
-      "name": "",
+      "name": "Monitor internal failure",
       "portKind": "flow"
     },
     {
       "id": "b26082fd-ef88-8b52-a5d0-2df9a129c14a",
       "kind": "port",
-      "name": "",
+      "name": "Monitor mode to the monitor interface",
       "portKind": "flow"
     },
     {
       "id": "ea2bfb9f-2d42-8273-8f2b-dfd81e251b1c",
       "kind": "port",
-      "name": "",
+      "name": "Monitor mode to the alarm",
       "portKind": "flow"
     },
     {
@@ -48,7 +48,7 @@
       "kind": "state",
       "name": "INIT",
       "props": {
-        "entry": "alarm off; status Init",
+        "entry": "Alarm control := Off; Monitor status := Init",
         "satisfies": "req:f5c63fc5-93ea-8e3d-b7cf-821ebc7fa092,req:af200242-af7a-8552-9e1f-5116c583945d"
       }
     },
@@ -57,7 +57,7 @@
       "kind": "state",
       "name": "NORMAL",
       "props": {
-        "entry": "status On",
+        "entry": "Monitor status := On",
         "satisfies": "req:f5c63fc5-93ea-8e3d-b7cf-821ebc7fa092"
       }
     },
@@ -66,14 +66,16 @@
       "kind": "state",
       "name": "FAILED",
       "props": {
-        "entry": "alarm on; status Failed",
+        "entry": "Alarm control := On; Monitor status := Failed",
+        "terminal": "yes",
         "satisfies": "req:f5c63fc5-93ea-8e3d-b7cf-821ebc7fa092,req:af200242-af7a-8552-9e1f-5116c583945d"
       }
     },
     {
-      "id": "2c35f5b7-74d6-875f-a828-5cc697b5314d",
-      "kind": "final",
-      "name": ""
+      "id": "548870b3-f480-8664-ac2d-5d5335d6e5bb",
+      "kind": "annotation",
+      "name": "",
+      "content": "**monitorOK**: no monitor interface failure, no monitor internal failure, and the current temperature valid.\n\nPower-on enters INIT, and only a power cycle takes the monitor out of FAILED."
     },
     {
       "id": "a37e9385-9b17-81d0-b8cc-21c0c2dedf68",
@@ -87,7 +89,7 @@
       "kind": "transition",
       "name": "",
       "props": {
-        "guard": "status == valid"
+        "guard": "monitorOK"
       },
       "from": "69a96408-f5cb-87c4-8483-763178ec1059",
       "to": "9b8b97bb-edd6-8fd8-a0ec-c5f5b5839f37"
@@ -97,7 +99,7 @@
       "kind": "transition",
       "name": "",
       "props": {
-        "guard": "initTime > 1.0"
+        "guard": "initTime > 1.0 s && !monitorOK"
       },
       "from": "69a96408-f5cb-87c4-8483-763178ec1059",
       "to": "fa852596-1cba-833a-9d10-bf8717d8a8cb"
@@ -107,40 +109,10 @@
       "kind": "transition",
       "name": "",
       "props": {
-        "guard": "status == invalid"
+        "guard": "!monitorOK"
       },
       "from": "9b8b97bb-edd6-8fd8-a0ec-c5f5b5839f37",
       "to": "fa852596-1cba-833a-9d10-bf8717d8a8cb"
-    },
-    {
-      "id": "9940ff86-37dd-890f-a227-cde41039fa76",
-      "kind": "transition",
-      "name": "",
-      "props": {
-        "trigger": "power off"
-      },
-      "from": "69a96408-f5cb-87c4-8483-763178ec1059",
-      "to": "2c35f5b7-74d6-875f-a828-5cc697b5314d"
-    },
-    {
-      "id": "c188f61e-165d-8923-b11e-eb1bb72f5cfc",
-      "kind": "transition",
-      "name": "",
-      "props": {
-        "trigger": "power off"
-      },
-      "from": "9b8b97bb-edd6-8fd8-a0ec-c5f5b5839f37",
-      "to": "2c35f5b7-74d6-875f-a828-5cc697b5314d"
-    },
-    {
-      "id": "aa9bea04-1823-8609-b464-84f503aefd1d",
-      "kind": "transition",
-      "name": "",
-      "props": {
-        "trigger": "power off"
-      },
-      "from": "fa852596-1cba-833a-9d10-bf8717d8a8cb",
-      "to": "2c35f5b7-74d6-875f-a828-5cc697b5314d"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "4d677e35-eb9f-8ed7-98e3-35ea9e714f3f",
-  "name": "",
+  "name": "Current temperature",
   "category": "bridge",
   "kind": "Bridge",
   "edge": "bridge",

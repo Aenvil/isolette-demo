@@ -1,13 +1,13 @@
 {
-  "id": "60a6a267-a21e-8df6-8286-ba037f74e8e0",
-  "name": "",
+  "id": "0be0795f-d129-865d-a23b-c53b0e79af7f",
+  "name": "Operator settings and feedback",
   "category": "bridge",
   "kind": "Bridge",
   "edge": "bridge",
-  "parent": "55b72b72-2698-8089-bc26-5423cad94546",
+  "parent": "54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267",
   "wires": [
     {
-      "id": "edb8f01b-75f0-882c-b0c4-a8244a5928e0",
+      "id": "37da0d2e-8214-88e7-a066-44d9071bbc92",
       "name": "Lower desired temperature",
       "direction": "uni",
       "source": "from",
@@ -16,7 +16,7 @@
       "typeRef": "type:2e25f01a-cc76-8185-afe8-57e6304c5a11"
     },
     {
-      "id": "23d083e0-4176-8d3d-bc29-d2266ab1148f",
+      "id": "732772ed-975a-841f-97a1-e3d4fa1fdd71",
       "name": "Upper desired temperature",
       "direction": "uni",
       "source": "from",
@@ -25,7 +25,7 @@
       "typeRef": "type:2e25f01a-cc76-8185-afe8-57e6304c5a11"
     },
     {
-      "id": "2cfb7f36-ae85-8f9c-be66-378cc0401b79",
+      "id": "edb34a3b-a675-86a3-bc99-2ab998f173d3",
       "name": "Lower alarm temperature",
       "direction": "uni",
       "source": "from",
@@ -34,7 +34,7 @@
       "typeRef": "type:2e25f01a-cc76-8185-afe8-57e6304c5a11"
     },
     {
-      "id": "c329392d-d935-8551-8f4d-7364d5f86a4b",
+      "id": "0c8e19d6-fc25-8fbd-9103-59af960dc407",
       "name": "Upper alarm temperature",
       "direction": "uni",
       "source": "from",
@@ -43,7 +43,25 @@
       "typeRef": "type:2e25f01a-cc76-8185-afe8-57e6304c5a11"
     },
     {
-      "id": "ba30dfea-6bdb-8b1f-bfaf-51ab3fd71f9e",
+      "id": "061ea7d0-45e5-8478-8cd8-015cce7406dd",
+      "name": "Desired temperature validity",
+      "direction": "uni",
+      "source": "from",
+      "format": "",
+      "unit": "",
+      "typeRef": "type:7fbf5526-c5ec-838d-a59b-8877e2a6e29f"
+    },
+    {
+      "id": "5e95d41a-5b21-8b55-8a29-97bc23080c12",
+      "name": "Alarm temperature validity",
+      "direction": "uni",
+      "source": "from",
+      "format": "",
+      "unit": "",
+      "typeRef": "type:7fbf5526-c5ec-838d-a59b-8877e2a6e29f"
+    },
+    {
+      "id": "3c446c5b-9f44-8641-b95b-eddc17177cae",
       "name": "Display temperature",
       "direction": "uni",
       "source": "to",
@@ -52,7 +70,7 @@
       "typeRef": "type:c020be3d-6d4c-8148-9963-817005baa23b"
     },
     {
-      "id": "71cd56da-3c32-8318-922c-bbb3fc5cce40",
+      "id": "293d75b1-15ec-8c17-85df-b5dff715c480",
       "name": "Regulator status",
       "direction": "uni",
       "source": "to",
@@ -61,7 +79,7 @@
       "typeRef": "type:19f0fa7b-c2a9-8b94-a198-987898be0e98"
     },
     {
-      "id": "c0e2f09c-9d84-8a78-bb47-d6ac71c15c69",
+      "id": "4439a303-b613-8a54-8fbe-5d8d9f44e1f7",
       "name": "Monitor status",
       "direction": "uni",
       "source": "to",
@@ -70,7 +88,7 @@
       "typeRef": "type:19f0fa7b-c2a9-8b94-a198-987898be0e98"
     },
     {
-      "id": "a2ad153f-fe97-8a7e-a293-90995adf04f6",
+      "id": "9389f224-c172-83ce-9381-a5790231f87c",
       "name": "Alarm control",
       "direction": "uni",
       "source": "to",

@@ -1,0 +1,19 @@
+{
+  "id": "e43b7718-6bc2-8e89-bcab-8ea39e11d19e",
+  "name": "Air temperature sensing",
+  "category": "bridge",
+  "kind": "Bridge",
+  "edge": "bridge",
+  "parent": "54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267",
+  "wires": [
+    {
+      "id": "ce0bc338-61ee-804a-84fe-4be2b4f3b2e0",
+      "name": "Heat",
+      "direction": "uni",
+      "source": "from",
+      "format": "",
+      "unit": "",
+      "typeRef": "type:8fbad844-c13d-881e-baa5-60515b358492"
+    }
+  ]
+}

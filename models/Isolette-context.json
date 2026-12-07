@@ -12,7 +12,8 @@
       "kind": "actor",
       "name": "Nurse",
       "props": {
-        "terminal": "yes"
+        "terminal": "yes",
+        "studied": "yes"
       }
     },
     {
@@ -26,13 +27,14 @@
       "kind": "external",
       "name": "Infant",
       "props": {
-        "terminal": "yes"
+        "terminal": "yes",
+        "studied": "yes"
       }
     },
     {
       "id": "4d760207-8c40-8f71-ab02-cce37b749bcf",
       "kind": "interface",
-      "name": "",
+      "name": "Nurse controls and displays",
       "from": "47e90a99-65a8-8c45-a16f-6fc5549eea52",
       "to": "11f9d3fc-7af3-8bd6-bb4c-d40791f1557c",
       "pageId": "60a6a267-a21e-8df6-8286-ba037f74e8e0",
@@ -41,7 +43,7 @@
     {
       "id": "a0346897-ca19-8d7f-b98a-e5148b6e1de6",
       "kind": "interface",
-      "name": "",
+      "name": "Infant warming",
       "from": "11f9d3fc-7af3-8bd6-bb4c-d40791f1557c",
       "to": "986749c8-07e6-8c69-8252-fe938727e63f",
       "pageId": "baaef63f-5a39-8376-a8f0-9a95ec7a278f",

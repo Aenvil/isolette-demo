@@ -11,25 +11,25 @@
     {
       "id": "6fb11e92-db57-8aa5-8475-433e16641fb5",
       "kind": "port",
-      "name": "",
+      "name": "Current temperature",
       "portKind": "flow"
     },
     {
       "id": "1de65fda-9c21-89c6-b3d1-55d75b15d917",
       "kind": "port",
-      "name": "",
+      "name": "Alarm range",
       "portKind": "flow"
     },
     {
       "id": "3d1ebf49-390c-8651-b063-c91a9e35a639",
       "kind": "port",
-      "name": "",
+      "name": "Monitor mode",
       "portKind": "flow"
     },
     {
       "id": "9177f817-2aa9-8ca3-9685-007fd3eb1046",
       "kind": "port",
-      "name": "",
+      "name": "Alarm control",
       "portKind": "flow"
     },
     {
@@ -37,8 +37,8 @@
       "kind": "wave",
       "name": "Current temperature",
       "props": {
-        "wave": "0..1......0.",
-        "states": "inside, outside",
+        "wave": "2.0...1..2......",
+        "states": "outside the alarm range, in the 0.5 °F margin, inside by 0.5 °F or more",
         "ref": "port:6fb11e92-db57-8aa5-8475-433e16641fb5"
       }
     },
@@ -47,8 +47,8 @@
       "kind": "wave",
       "name": "Alarm control",
       "props": {
-        "wave": "0.....1.....",
-        "states": "off, on",
+        "wave": "1....0....1.....",
+        "states": "on, off",
         "ref": "port:9177f817-2aa9-8ca3-9685-007fd3eb1046",
         "satisfies": "req:f885d5e4-217d-83d6-877a-581e8f275756,req:eb49b6fb-a6c6-8cef-823f-423bc22b12bc,req:d4d8a468-3879-8834-bdaa-19e8da177f3b"
       }
@@ -58,8 +58,8 @@
       "kind": "waveEdge",
       "name": "",
       "props": {
-        "from": "Current temperature:3",
-        "to": "Alarm control:6",
+        "from": "Current temperature:2",
+        "to": "Alarm control:5",
         "text": "< 5 s",
         "shape": "arrow"
       }
@@ -70,15 +70,16 @@
       "name": "",
       "props": {
         "label": "5 s limit",
-        "from": "Alarm control:8"
+        "from": "Alarm control:7"
       }
     }
   ],
   "props": {
     "subtype": "state",
-    "ticks": "12",
+    "ticks": "16",
     "hscale": "1",
-    "every": "6",
-    "pitch": "80"
+    "every": "4",
+    "pitch": "160",
+    "head": "While the monitor mode is NORMAL. The handbook sets no limit on how soon the alarm turns off."
   }
 }

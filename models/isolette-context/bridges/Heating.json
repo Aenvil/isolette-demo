@@ -1,19 +1,19 @@
 {
-  "id": "521b4272-be4a-8668-b828-62cf6617cebb",
-  "name": "",
+  "id": "c3aa927a-edb9-8d25-a83a-2d81fda45047",
+  "name": "Heating",
   "category": "bridge",
   "kind": "Bridge",
   "edge": "bridge",
   "parent": "54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267",
   "wires": [
     {
-      "id": "9874b799-087f-8731-9937-757caae7eaec",
-      "name": "Heat control",
+      "id": "a2fa4754-ef5f-87ec-b867-64a61b9431d7",
+      "name": "Heat",
       "direction": "uni",
       "source": "from",
       "format": "",
       "unit": "",
-      "typeRef": "type:a66edd0d-c765-898b-9e5d-af4f6976cf45"
+      "typeRef": "type:8fbad844-c13d-881e-baa5-60515b358492"
     }
   ]
 }

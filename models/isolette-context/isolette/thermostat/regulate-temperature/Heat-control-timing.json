@@ -11,25 +11,25 @@
     {
       "id": "00c79b93-91d0-81dd-a889-7ec20f92a889",
       "kind": "port",
-      "name": "",
+      "name": "Current temperature",
       "portKind": "flow"
     },
     {
       "id": "ba198bd9-d540-817f-8eeb-bd06da6d909b",
       "kind": "port",
-      "name": "",
+      "name": "Desired range",
       "portKind": "flow"
     },
     {
       "id": "50de1987-d60c-85dd-9971-f1bac0246d29",
       "kind": "port",
-      "name": "",
+      "name": "Regulator mode",
       "portKind": "flow"
     },
     {
       "id": "f1a2ed35-f590-842e-8e5c-9a88d6cfb5f4",
       "kind": "port",
-      "name": "",
+      "name": "Heat control",
       "portKind": "flow"
     },
     {
@@ -37,8 +37,8 @@
       "kind": "wave",
       "name": "Current temperature",
       "props": {
-        "wave": "0.1.......0.",
-        "states": "in range, below range",
+        "wave": "1.2...1..0...1..",
+        "states": "above range, in range, below range",
         "ref": "port:00c79b93-91d0-81dd-a889-7ec20f92a889"
       }
     },
@@ -47,8 +47,8 @@
       "kind": "wave",
       "name": "Heat control",
       "props": {
-        "wave": "0....1......",
-        "states": "off, on",
+        "wave": "1...0......1....",
+        "states": "on, off",
         "ref": "port:f1a2ed35-f590-842e-8e5c-9a88d6cfb5f4",
         "satisfies": "req:444b2942-e3b2-8471-bf38-441bd3faa8d0,req:3b650aab-39f2-839b-8505-7707b4e7bc23,req:c41f1405-79e9-8b25-bf1a-fc4a1e9dd426"
       }
@@ -59,8 +59,19 @@
       "name": "",
       "props": {
         "from": "Current temperature:2",
-        "to": "Heat control:5",
-        "text": "≤ 6.0 s",
+        "to": "Heat control:4",
+        "text": "< 6.0 s",
+        "shape": "arrow"
+      }
+    },
+    {
+      "id": "f2697a41-d7a9-8a37-bc83-78d1fc357e4c",
+      "kind": "waveEdge",
+      "name": "",
+      "props": {
+        "from": "Current temperature:9",
+        "to": "Heat control:11",
+        "text": "< 6.0 s",
         "shape": "arrow"
       }
     },
@@ -72,13 +83,23 @@
         "label": "6.0 s limit",
         "from": "Heat control:8"
       }
+    },
+    {
+      "id": "ed5e0688-cc93-84eb-8a20-437db335b024",
+      "kind": "waveMark",
+      "name": "",
+      "props": {
+        "label": "6.0 s limit",
+        "from": "Heat control:15"
+      }
     }
   ],
   "props": {
     "subtype": "state",
-    "ticks": "12",
+    "ticks": "16",
     "hscale": "1",
-    "every": "6",
-    "pitch": "80"
+    "every": "4",
+    "pitch": "160",
+    "head": "While the regulator mode is NORMAL. Inside the desired range the heat control does not change."
   }
 }
