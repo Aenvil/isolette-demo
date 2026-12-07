@@ -1,0 +1,12 @@
+{
+  "id": "9505b2ef-6c77-8018-9e93-fc8219a0ce1c",
+  "method": "Inspection",
+  "procedure": "Read use case Configure the Isolette of the handbook; it passes if it says that the nurse sets the desired temperature range and the alarm temperature range.",
+  "attachments": [],
+  "verdict": "not_verified",
+  "owner": [],
+  "verifies": [
+    "req:033f6262-b3b4-8277-8264-0a0dce721735"
+  ],
+  "createdAt": "2026-11-04T08:01:25.000Z"
+}

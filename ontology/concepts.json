@@ -19,7 +19,7 @@
     "hidden": [],
     "definition": "A knob, key or switch on the operator interface with which the nurse sets the isolette.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:53.000Z"
+    "addedAt": "2026-11-04T08:00:55.000Z"
   },
   {
     "id": "17deda01-047f-8256-93d2-d0763942695d",
@@ -173,6 +173,17 @@
     "addedAt": "2026-11-04T08:00:08.000Z"
   },
   {
+    "id": "4efde28e-73fb-80e8-983e-2bac9df559d0",
+    "kind": "term",
+    "preferred": "context study",
+    "admitted": [],
+    "deprecated": [],
+    "hidden": [],
+    "definition": "A specification of what is learnt about something the isolette serves or works in but which is not designed — the nurse, the infant. Its entries are study results, and the requirements that follow from one derive from it.",
+    "scope": "project",
+    "addedAt": "2026-11-04T08:00:52.000Z"
+  },
+  {
     "id": "5e0b76f1-eaa6-82a1-b9aa-8fda6972a68d",
     "kind": "term",
     "preferred": "data sheet",
@@ -215,6 +226,17 @@
     "definition": "A description of one way the nurse uses the isolette, step by step.",
     "scope": "project",
     "addedAt": "2026-11-04T08:00:40.000Z"
+  },
+  {
+    "id": "68255ff2-3af4-8ce4-8f09-dc667e0936e7",
+    "kind": "term",
+    "preferred": "study result",
+    "admitted": [],
+    "deprecated": [],
+    "hidden": [],
+    "definition": "An entry of a context study: a statement of fact about the context, checked against where it was learnt, which nothing in the design satisfies.",
+    "scope": "project",
+    "addedAt": "2026-11-04T08:00:53.000Z"
   },
   {
     "id": "6ab45ef7-f1ee-8bdc-9039-c091c259540b",
@@ -476,7 +498,7 @@
     "hidden": [],
     "definition": "What the thermostat reports back to the operator interface: the display temperature, the regulator and monitor status and the alarm control.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:54.000Z"
+    "addedAt": "2026-11-04T08:00:56.000Z"
   },
   {
     "id": "d56ea9a3-7641-8efe-b544-0201fa212930",
@@ -542,7 +564,7 @@
     "hidden": [],
     "definition": "Whoever works the operator interface; in this project, the nurse.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:52.000Z"
+    "addedAt": "2026-11-04T08:00:54.000Z"
   },
   {
     "id": "e6c75ec3-4b12-8d57-a2eb-29f0774aa27b",
@@ -623,6 +645,6 @@
     "hidden": [],
     "definition": "The act of the nurse giving a temperature setting its value at the operator interface.",
     "scope": "project",
-    "addedAt": "2026-11-04T08:00:55.000Z"
+    "addedAt": "2026-11-04T08:00:57.000Z"
   }
 ]

@@ -51,6 +51,7 @@
       "name": "Manage Alarm",
       "definitionId": "e03546fa-7a94-8923-aa80-68dbc8c8534a",
       "props": {
+        "allocatedTo": "page:54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267#700f1a44-cd7e-847d-8368-aba99a22c7e3",
         "satisfies": "req:f885d5e4-217d-83d6-877a-581e8f275756,req:eb49b6fb-a6c6-8cef-823f-423bc22b12bc"
       }
     },
@@ -60,6 +61,7 @@
       "name": "Manage Monitor Mode",
       "definitionId": "56a91be1-3239-82b6-ad15-1ae45ce4ebe1",
       "props": {
+        "allocatedTo": "page:54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267#700f1a44-cd7e-847d-8368-aba99a22c7e3",
         "satisfies": "req:f5c63fc5-93ea-8e3d-b7cf-821ebc7fa092"
       }
     },

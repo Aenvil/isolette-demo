@@ -7,6 +7,40 @@
   "createdAt": "2026-11-04T08:00:00.000Z",
   "requirements": [
     {
+      "ssid": "d9ba8267-1be9-87db-9197-0b8b5deb9698",
+      "children": [
+        {
+          "ssid": "033f6262-b3b4-8277-8264-0a0dce721735",
+          "children": []
+        },
+        {
+          "ssid": "1f79ae59-1880-8bac-b798-b0e39a4405e4",
+          "children": []
+        },
+        {
+          "ssid": "581ab799-e8b6-817c-afec-dac7864b5b7d",
+          "children": []
+        }
+      ]
+    },
+    {
+      "ssid": "6064ae8c-df0e-81f3-a8d3-b1669eadc67f",
+      "children": [
+        {
+          "ssid": "39751954-7754-869f-b362-511d7347583b",
+          "children": []
+        },
+        {
+          "ssid": "4e708f18-685e-8963-b14c-9f22f513ae39",
+          "children": []
+        },
+        {
+          "ssid": "8eca7200-176e-84a3-8a12-c6932fdbfdb4",
+          "children": []
+        }
+      ]
+    },
+    {
       "ssid": "589b7075-6899-89a5-b367-a90b949994fe",
       "children": [
         {

@@ -1,0 +1,12 @@
+{
+  "id": "f16224a1-6830-8666-bedf-c016f0cdcf1e",
+  "method": "Inspection",
+  "procedure": "Read A.2.2 of the handbook; it passes if it says that the operator interface shows the nurse the display temperature and the regulator and monitor status.",
+  "attachments": [],
+  "verdict": "not_verified",
+  "owner": [],
+  "verifies": [
+    "req:1f79ae59-1880-8bac-b798-b0e39a4405e4"
+  ],
+  "createdAt": "2026-11-04T08:01:26.000Z"
+}

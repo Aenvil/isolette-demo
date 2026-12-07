@@ -1,0 +1,12 @@
+{
+  "id": "3898d609-128e-85e1-b069-131e86e91233",
+  "method": "Inspection",
+  "procedure": "Read A.2.1 of the handbook; it passes if it says that the isolette keeps the infant at a safe temperature by controlling the temperature of the air around it.",
+  "attachments": [],
+  "verdict": "not_verified",
+  "owner": [],
+  "verifies": [
+    "req:39751954-7754-869f-b362-511d7347583b"
+  ],
+  "createdAt": "2026-11-04T08:01:28.000Z"
+}

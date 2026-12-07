@@ -1,0 +1,12 @@
+{
+  "id": "e4441251-39b7-853d-a77c-c49649d44c5b",
+  "method": "Inspection",
+  "procedure": "Read A.4 of the handbook; it passes if it says that safety requirements SR-1 and SR-2 exist to keep the infant from harm.",
+  "attachments": [],
+  "verdict": "not_verified",
+  "owner": [],
+  "verifies": [
+    "req:8eca7200-176e-84a3-8a12-c6932fdbfdb4"
+  ],
+  "createdAt": "2026-11-04T08:01:30.000Z"
+}

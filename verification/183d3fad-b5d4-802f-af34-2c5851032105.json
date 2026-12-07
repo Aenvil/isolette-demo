@@ -1,0 +1,12 @@
+{
+  "id": "183d3fad-b5d4-802f-af34-2c5851032105",
+  "method": "Inspection",
+  "procedure": "Read safety requirement SR-2 of the handbook; it passes if it says that the alarm warns the nurse of an unsafe temperature or a failure of the monitor.",
+  "attachments": [],
+  "verdict": "not_verified",
+  "owner": [],
+  "verifies": [
+    "req:581ab799-e8b6-817c-afec-dac7864b5b7d"
+  ],
+  "createdAt": "2026-11-04T08:01:27.000Z"
+}

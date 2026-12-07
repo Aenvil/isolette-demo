@@ -33,6 +33,26 @@
       "portKind": "flow"
     },
     {
+      "id": "35c54d65-b319-8d01-9ae1-2fd2edb9870a",
+      "kind": "wave",
+      "name": "Regulator mode",
+      "props": {
+        "wave": "0...............",
+        "states": "NORMAL",
+        "ref": "port:50de1987-d60c-85dd-9971-f1bac0246d29"
+      }
+    },
+    {
+      "id": "d50fadc7-304f-83cb-a8ea-98e7aa2db7df",
+      "kind": "wave",
+      "name": "Desired range",
+      "props": {
+        "wave": "0...............",
+        "states": "97–99 °F",
+        "ref": "port:ba198bd9-d540-817f-8eeb-bd06da6d909b"
+      }
+    },
+    {
       "id": "c07bd71d-1e21-8e09-8f7f-3cc808f3b036",
       "kind": "wave",
       "name": "Current temperature",
@@ -100,6 +120,6 @@
     "hscale": "1",
     "every": "4",
     "pitch": "160",
-    "head": "While the regulator mode is NORMAL. Inside the desired range the heat control does not change."
+    "head": "Inside the desired range the heat control does not change."
   }
 }

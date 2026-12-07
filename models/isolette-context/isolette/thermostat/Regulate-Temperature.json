@@ -57,6 +57,7 @@
       "name": "Manage Heat Source",
       "definitionId": "fbf2ffae-8429-8b76-bdad-7390b6b02549",
       "props": {
+        "allocatedTo": "page:54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267#700f1a44-cd7e-847d-8368-aba99a22c7e3",
         "satisfies": "req:444b2942-e3b2-8471-bf38-441bd3faa8d0,req:3b650aab-39f2-839b-8505-7707b4e7bc23"
       }
     },
@@ -66,6 +67,7 @@
       "name": "Manage Regulator Mode",
       "definitionId": "d6c7a0a0-4206-884b-83d7-9718b249b005",
       "props": {
+        "allocatedTo": "page:54d77d3d-2c6c-8da5-b1bf-9e60dd6fa267#700f1a44-cd7e-847d-8368-aba99a22c7e3",
         "satisfies": "req:df781aa2-c54a-8d8a-80ff-d58571fafd24"
       }
     },

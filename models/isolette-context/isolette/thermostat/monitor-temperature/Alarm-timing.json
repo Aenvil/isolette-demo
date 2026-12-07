@@ -33,6 +33,26 @@
       "portKind": "flow"
     },
     {
+      "id": "ad63f38c-05fc-8dd9-a1aa-e75807d7bc72",
+      "kind": "wave",
+      "name": "Monitor mode",
+      "props": {
+        "wave": "0...............",
+        "states": "NORMAL",
+        "ref": "port:3d1ebf49-390c-8651-b063-c91a9e35a639"
+      }
+    },
+    {
+      "id": "c42060a3-059e-80b4-ab5a-c6bf9b865d81",
+      "kind": "wave",
+      "name": "Alarm range",
+      "props": {
+        "wave": "0...............",
+        "states": "95–101 °F",
+        "ref": "port:1de65fda-9c21-89c6-b3d1-55d75b15d917"
+      }
+    },
+    {
       "id": "6cd77808-b056-8c9a-b680-2e01fcd45270",
       "kind": "wave",
       "name": "Current temperature",
@@ -80,6 +100,6 @@
     "hscale": "1",
     "every": "4",
     "pitch": "160",
-    "head": "While the monitor mode is NORMAL. The handbook sets no limit on how soon the alarm turns off."
+    "head": "The handbook sets no limit on how soon the alarm turns off."
   }
 }
