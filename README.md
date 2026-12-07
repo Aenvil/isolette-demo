@@ -44,13 +44,12 @@ is in draw mode, and Finalise reports it *not finalised*.
 
 ## Opening it
 
-In Jig, choose **Open the demo…** on the start screen: Jig clones this repository, at the tag that
-matches its own version, into a folder you pick. Or clone it yourself and use **File › Open…**.
+In Jig, choose **Open the demo…** on the start screen: Jig clones the latest of this repository into
+a folder you pick, so you always start from what the community has fixed so far. Or clone it
+yourself and use **File › Open…**. Pull to bring in what changed since.
 
-## Tags
-
-`jig-v<version>` marks the commit a Jig release opens — the demo in that release's project format.
-A newer Jig can open an older demo (it migrates it); an older Jig refuses a newer one.
+The demo is kept in the project format of the latest Jig. An older Jig refuses a project saved in a
+newer format — update Jig if it does.
 
 ## Contributing
 
